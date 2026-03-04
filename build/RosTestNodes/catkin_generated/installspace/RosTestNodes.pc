@@ -1,0 +1,8 @@
+prefix=/mnt/c/Users/Loura/Documents/Kandidat/RosTest/install
+
+Name: RosTestNodes
+Description: Description of RosTestNodes
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

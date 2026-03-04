@@ -1,0 +1,8 @@
+prefix=/mnt/c/Users/Loura/Documents/Kandidat/ROSTest/devel
+
+Name: RosTest
+Description: Description of RosTest
+Version: 0.0.0
+Cflags: -I/mnt/c/Users/Loura/Documents/Kandidat/ROSTest/devel/include
+Libs: -L${prefix}/lib 
+Requires: 

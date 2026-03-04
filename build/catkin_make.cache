@@ -1,0 +1,2 @@
+RosTest
+-DCATKIN_DEVEL_PREFIX=/mnt/c/Users/Loura/Documents/Kandidat/ROSTest/devel -DCMAKE_INSTALL_PREFIX=/mnt/c/Users/Loura/Documents/Kandidat/ROSTest/install -G Unix Makefiles
